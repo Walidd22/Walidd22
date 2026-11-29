@@ -22,12 +22,13 @@
 
 ## 👋 About Me
 
-I'm a self-taught full-stack software developer in **Tripoli, Lebanon**, coding since 2020 and working remotely across EMEA hours. I don't have an engineering degree yet; I take on engineering-level work, and becoming a software engineer is where I'm heading.
+I'm a self-taught full-stack software developer in **Tripoli, Lebanon**, coding since 2020 and working remotely across EMEA hours. I'm not officially an engineer yet, though the work is engineering-level.
 
-I build and run production web systems end to end: the data model, the API, the interface, the deploy, and the security, tests and backups that keep a live business running. I run **[WebRift](https://webrift.dev)**, my solo software agency: online stores, restaurant platforms, websites and AI tools, built for clients from scratch. As a freelancer I built an AI voice-interview HR platform for a client, and I owned the UI/UX layer of **Aris AI**, a real-time trading platform.
+I build custom software and tailor systems to each client's problem, end to end: the data model, the API, the interface, the infrastructure, and the security, tests and backups that keep a live business running. I work with whatever the job calls for, from existing platforms and AI harnesses to OSINT and any tools or architecture that fit, and build custom harnesses, agents and integrations where nothing does. I run **[WebRift](https://webrift.dev)**, my web and digital product studio. As sole developer I built an AI voice-interview HR platform for a client, and I owned the UI/UX layer of **Aris AI**, a real-time trading platform.
 
 - 🔭 &nbsp;**Building** — WebRift client platforms · WebRift OS
 - 🎯 &nbsp;**Focus** — commerce &amp; data integrity · edge infrastructure · interfaces that hold up on any phone
+- 🚗 &nbsp;**Expanding into** — embedded systems engineering: automotive and hardware integration
 - 🌍 &nbsp;**Languages** — English · Arabic (real RTL in production)
 - ⚡ &nbsp;**Open to** — full-time, contract &amp; freelance · remote · EMEA hours
 
