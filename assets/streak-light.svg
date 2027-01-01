@@ -5,7 +5,7 @@
 <rect x="0.5" y="0.5" width="399" height="209" rx="12" fill="#FFFFFF" stroke="#D9DFE8"/>
 <rect x="16" y="0.5" width="368" height="2" rx="1" fill="url(#g)"/>
 <text x="20" y="34" fill="#0E1624" font-size="15" font-weight="600">Streaks</text>
-<text x="380" y="34" fill="#5A6678" font-size="12" text-anchor="end">Jul 2025 – Dec 2026</text>
+<text x="380" y="34" fill="#5A6678" font-size="12" text-anchor="end">Jul 2025 – Jan 2027</text>
 <line x1="140" y1="70" x2="140" y2="170" stroke="#D9DFE8"/>
 <line x1="260" y1="70" x2="260" y2="170" stroke="#D9DFE8"/>
 <circle cx="200" cy="118" r="40" fill="none" stroke="#EEF2F7" stroke-width="7"/>
